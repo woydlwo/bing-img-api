@@ -2,7 +2,6 @@
   "name": "bing-img-api-worker",
   "version": "1.0.0",
   "private": true,
-  "preview_urls": false // 如果不需要预览 URL，设为 false 可彻底规避相关路由管理
   "type": "module",
   "scripts": {
     "check": "node --check src/index.js",
