@@ -3,6 +3,7 @@
   "name": "bing-img-api",
   "main": "src/index.js",
   "workers_dev": true,
+  "preview_urls": false, // 如果不需要预览 URL，设为 false 可彻底规避相关路由管理
   "routes": [
     { "pattern": "bing-img.wuw.li", "custom_domain": true }
   ],
